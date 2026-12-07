@@ -2,6 +2,12 @@
 
 ForgeLab AI Terminal is an Android development workspace that combines a real PTY-backed terminal, PRoot Linux userspace, Python tools, AI providers, file management, and SSH/VPS utilities.
 
+## APK Download
+
+The repository APK is available at [releases/ForgeLab_AI_Terminal.apk](./releases/ForgeLab_AI_Terminal.apk).
+
+This repository copy is the verified debug build signed with the Android debug key. For a production installation, configure the release signing secrets and build the signed release variant.
+
 | Project | Details |
 | --- | --- |
 | Team | ForgeLab Team |
