@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="forgelab_home" path="rootfs/home/forgelab/" />
+    <files-path name="forgelab_workspace" path="rootfs/workspace/" />
+    <cache-path name="exports" path="exports/" />
+</paths>

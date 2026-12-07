@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ForgeLab AI Terminal</string>
+    <string name="terminal_service_channel_name">Linux Terminal Sessions</string>
+    <string name="terminal_service_notification_title">ForgeLab Linux Session Active</string>
+</resources>
